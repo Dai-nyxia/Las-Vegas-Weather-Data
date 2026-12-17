@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Las Vegas Desert Weather Visualization</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://jsdelivr.net"></script>
+</head>
+<body>
+  <div class="desert-wrapper">
+    <header class="header">
+      <h1>🌵 Las Vegas, NV Weather</h1>
+      <p>Average Monthly High & Low Temperatures in the Mojave Desert</p>
+    </header>
+
+    <div class="controls">
+      <button id="toggleUnitBtn">Switch to Celsius (°C)</button>
+    </div>
+
+    <div class="chart-card">
+      <canvas id="vegasWeatherChart"></canvas>
+    </div>
+
+    <footer class="stats-bar">
+      <div class="stat-box">
+        <span class="stat-label">Hottest Month</span>
+        <span class="stat-value" id="hottestStat">July (104°F)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Coolest Month</span>
+        <span class="stat-value" id="coolestStat">December (39°F)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Annual Sunshine</span>
+        <span class="stat-value">~294 Days ☀️</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
