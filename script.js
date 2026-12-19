@@ -3,13 +3,13 @@ const toggleUnitBtn = document.getElementById("toggleUnitBtn");
 const hottestStat = document.getElementById("hottestStat");
 const coolestStat = document.getElementById("coolestStat");
 
-const months = [
+const months = new Array(
   "Jan", "Feb", "Mar", "Apr", "May", "Jun",
   "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
-];
+);
 
-const highsF =;
-const lowsF  =;
+const highsF = new Array(58, 63, 71, 79, 89, 100, 104, 102, 94, 80, 66, 57);
+const lowsF  = new Array(39, 43, 49, 56, 65, 75, 81, 79, 71, 58, 46, 39);
 
 let isFahrenheit = true;
 
