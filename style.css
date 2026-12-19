@@ -10,7 +10,6 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  /* Desert sunset & sand dunes gradient */
   background: linear-gradient(180deg, #ff7e5f 0%, #feb47b 45%, #d99b66 80%, #8c4a27 100%);
   color: #3e1f0d;
   padding: 20px;
@@ -69,6 +68,7 @@ button:active {
 }
 
 .chart-card {
+  position: relative;
   background: #ffffff;
   border: 1px solid #ecc6a6;
   border-radius: 12px;
