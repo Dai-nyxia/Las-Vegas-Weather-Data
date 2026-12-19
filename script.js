@@ -61,7 +61,6 @@ const weatherChart = new Chart(ctx, {
   }
 });
 
-// Toggle between Fahrenheit and Celsius
 toggleUnitBtn.addEventListener("click", () => {
   isFahrenheit = !isFahrenheit;
 
