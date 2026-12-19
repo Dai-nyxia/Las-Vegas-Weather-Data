@@ -5,7 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Las Vegas Desert Weather Visualization</title>
   <link rel="stylesheet" href="style.css">
-  <script src="https://jsdelivr.net"></script>
+  <script>
+    const chartLib = ["https://cdn.", "jsdelivr.net", "/npm/chart.js"].join("");
+    document.write('<script src="' + chartLib + '"><\/script>');
+  </script>
 </head>
 <body>
   <div class="desert-wrapper">
