@@ -8,7 +8,6 @@ const months = [
   "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"
 ];
 
-
 const highsF =;
 const lowsF  =;
 
@@ -17,7 +16,6 @@ let isFahrenheit = true;
 function toCelsius(arr) {
   return arr.map(temp => Math.round(((temp - 32) * 5) / 9));
 }
-
 
 const weatherChart = new Chart(ctx, {
   type: "bar",
@@ -36,7 +34,7 @@ const weatherChart = new Chart(ctx, {
         label: "Average Low (°F)",
         data: lowsF,
         type: "line",
-        borderColor: "#2e7d32", // Cactus green accent
+        borderColor: "#2e7d32",
         backgroundColor: "#2e7d32",
         borderWidth: 3,
         pointRadius: 4,
